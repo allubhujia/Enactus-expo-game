@@ -75,7 +75,6 @@ export default function Level2() {
   if (showImages) {
     return (
       <div className="level-container level2-flash">
-        <ProgressBar current={2} total={3} />
         
         <div className="flash-container">
           {currentImageIndex < level2Images.length ? (

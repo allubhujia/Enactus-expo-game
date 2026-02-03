@@ -46,14 +46,22 @@ export const level2Images = [
 
 // Level 3: Spot the Green Objects
 export const level3Objects = [
-  { id: 1, name: "Cloth Bag", sustainable: true, emoji: "👜", x: 15, y: 20 },
-  { id: 2, name: "Plastic Bottle", sustainable: false, emoji: "🍾", x: 45, y: 35 },
-  { id: 3, name: "Bicycle", sustainable: true, emoji: "🚲", x: 70, y: 15 },
-  { id: 4, name: "Plant", sustainable: true, emoji: "🌱", x: 25, y: 65 },
-  { id: 5, name: "Styrofoam Box", sustainable: false, emoji: "📦", x: 80, y: 70 },
-  { id: 6, name: "Steel Straw", sustainable: true, emoji: "🥢", x: 55, y: 50 },
-  { id: 7, name: "Compost Bin", sustainable: true, emoji: "♻️", x: 35, y: 80 },
+  { id: 1, name: "Cloth Bag", sustainable: true, emoji: "👜", x: 10, y: 15 },
+  { id: 2, name: "Plastic Bottle", sustainable: false, emoji: "🍾", x: 30, y: 20 },
+  { id: 3, name: "Bicycle", sustainable: true, emoji: "🚲", x: 55, y: 10 },
+  { id: 4, name: "Plant", sustainable: true, emoji: "🌱", x: 20, y: 45 },
+  { id: 5, name: "Styrofoam Box", sustainable: false, emoji: "📦", x: 70, y: 40 },
+  { id: 6, name: "Steel Straw", sustainable: true, emoji: "🥢", x: 40, y: 30 },
+  { id: 7, name: "Compost Bin", sustainable: true, emoji: "♻️", x: 25, y: 70 },
+  { id: 8, name: "Solar Panel", sustainable: true, emoji: "☀️", x: 80, y: 15 },
+  { id: 9, name: "Plastic Bag", sustainable: false, emoji: "🛍️", x: 60, y: 55 },
+  { id: 10, name: "LED Bulb", sustainable: true, emoji: "💡", x: 10, y: 80 },
+  { id: 11, name: "Rainwater Tank", sustainable: true, emoji: "🚰", x: 85, y: 50 },
+  { id: 12, name: "Fast Fashion Shirt", sustainable: false, emoji: "👕", x: 72, y: 75 },
+  { id: 13, name: "Tree Plantation", sustainable: true, emoji: "🌳", x: 50, y: 85 },
+  { id: 14, name: "E-waste", sustainable: false, emoji: "🖥️", x: 90, y: 30 }
 ];
+
 
 export const getSustainableCount = (items) => {
   return items.filter(item => item.sustainable).length;

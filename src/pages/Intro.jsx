@@ -17,7 +17,7 @@ export default function Intro() {
             <span className="logo-line">GREEN HERO</span>
             <span className="logo-line">CHALLENGE</span>
           </h1>
-          <div className="logo-subtitle">VIBRANCE × UTSAV</div>
+          <div className="logo-subtitle">VIBRANCE × ENACTUS</div>
         </div>
 
         <div className="intro-info">
@@ -46,19 +46,9 @@ export default function Intro() {
           </div>
         </div>
 
-        <div className="intro-warning">
-          <p className="warning-text">{MESSAGES.intro.subtitle}</p>
-        </div>
-
         <Button onClick={() => navigate('/level1')} variant="primary">
           START CHALLENGE
         </Button>
-
-        <div className="sustainability-info">
-          <p className="sustainability-text">
-            🌱 Test your sustainability knowledge & win exclusive student deals
-          </p>
-        </div>
       </div>
     </div>
   );

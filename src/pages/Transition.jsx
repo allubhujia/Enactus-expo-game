@@ -10,7 +10,6 @@ export default function Transition() {
     const phases = [
       { name: 'wait', duration: 2000 },
       { name: 'flash', duration: 2000 },
-      { name: 'reveal', duration: 3000 },
     ];
 
     let currentIndex = 0;
@@ -50,19 +49,6 @@ export default function Transition() {
             <div className="flash-item">💚</div>
             <div className="flash-item">🏆</div>
             <div className="flash-item">✨</div>
-          </div>
-        </div>
-      )}
-
-      {phase === 'reveal' && (
-        <div className="transition-phase reveal">
-          <div className="reveal-content">
-            <h1 className="reveal-title">{MESSAGES.transition.reveal}</h1>
-            <div className="reveal-sparkles">
-              <span>✨</span>
-              <span>✨</span>
-              <span>✨</span>
-            </div>
           </div>
         </div>
       )}
